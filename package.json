@@ -1,0 +1,1 @@
+{"description":"The pettiest line a program ever delivered: one line about the pettiest thing a piece of software has ever done to a person.","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"pettiest-line","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
